@@ -1,0 +1,8 @@
+anthropic
+pinecone>=6.0.0
+httpx
+trafilatura
+playwright
+tavily-python
+pyyaml
+python-dotenv

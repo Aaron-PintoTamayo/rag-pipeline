@@ -1,0 +1,5 @@
+# Plug-and-play sources. Add/remove/swap URLs here — no code changes needed.
+# Each run scrapes every URL listed. Bad/unreachable URLs are skipped, not fatal.
+sources:
+  - url: https://www.ai.mil/
+    label: DoW CDAO homepage (example — replace with real event pages)
